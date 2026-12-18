@@ -1,0 +1,10 @@
+{
+	"id": "pi-smb-guard",
+	"name": "SMB Guard",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Make vault writes atomic on network shares: temp file + fsync + rename, so a crash or a dropped share cannot truncate a note to 0 bytes.",
+	"author": "Gabriel Ziebol",
+	"isDesktopOnly": true,
+	"authorUrl": "https://github.com/GmzAmz"
+}

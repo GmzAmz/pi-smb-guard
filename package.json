@@ -1,0 +1,20 @@
+{
+  "name": "pi-smb-guard",
+  "version": "0.1.0",
+  "description": "Make vault writes atomic on network shares: temp file + fsync + rename, so a crash or a dropped share cannot truncate a note to 0 bytes.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "node scripts/test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "^1.10.0",
+    "tslib": "^2.8.0",
+    "typescript": "^5.6.0"
+  }
+}
